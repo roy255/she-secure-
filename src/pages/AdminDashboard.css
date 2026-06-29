@@ -1,0 +1,81 @@
+/* Admin Dashboard Styles */
+.admin-page { padding: 30px 0 60px; }
+.admin-header { margin-bottom: 24px; }
+.admin-header h1 { display: flex; align-items: center; gap: 12px; font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+.admin-header p { color: var(--text-secondary); }
+
+/* Tabs */
+.admin-tabs { display: flex; gap: 4px; margin-bottom: 24px; overflow-x: auto; padding-bottom: 4px; }
+.admin-tab { display: flex; align-items: center; gap: 6px; padding: 10px 20px; border-radius: var(--radius-full); border: 1px solid var(--border-subtle); font-size: 0.85rem; font-weight: 500; white-space: nowrap; transition: all var(--transition-base); }
+.admin-tab.active { background: rgba(124, 58, 237, 0.15); border-color: var(--purple-500); color: var(--purple-300); }
+.admin-tab:hover { border-color: var(--border-hover); }
+
+/* Stats */
+.admin-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 24px; }
+.admin-stat-card { display: flex; align-items: center; gap: 16px; padding: 20px; }
+.admin-stat-icon { width: 48px; height: 48px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.admin-stat-value { display: block; font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; }
+.admin-stat-label { font-size: 0.82rem; color: var(--text-secondary); }
+.admin-stat-change { display: flex; align-items: center; gap: 4px; font-size: 0.78rem; font-weight: 600; margin-left: auto; }
+
+/* Grid */
+.admin-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+
+/* Lawyer Verification */
+.lawyer-verification-list { display: flex; flex-direction: column; gap: 12px; }
+.lawyer-verify-item { display: flex; justify-content: space-between; align-items: center; padding: 16px; background: var(--bg-elevated); border-radius: var(--radius-md); border: 1px solid var(--border-subtle); gap: 16px; flex-wrap: wrap; }
+.lawyer-verify-name { display: block; font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; }
+.lawyer-verify-detail { font-size: 0.78rem; color: var(--text-muted); }
+.lawyer-verify-actions { display: flex; gap: 8px; }
+.verify-btn { width: 36px; height: 36px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: center; transition: all var(--transition-base); }
+.verify-btn.approve { color: var(--emerald-400); }
+.verify-btn.approve:hover { background: rgba(16, 185, 129, 0.15); border-color: var(--emerald-400); }
+.verify-btn.reject { color: var(--rose-400); }
+.verify-btn.reject:hover { background: rgba(225, 29, 72, 0.15); border-color: var(--rose-400); }
+.verify-btn.view { color: var(--sky-400); }
+.verify-btn.view:hover { background: rgba(14, 165, 233, 0.15); border-color: var(--sky-400); }
+
+/* Reports Table */
+.reports-table { display: flex; flex-direction: column; gap: 8px; }
+.report-row-admin { display: flex; align-items: center; gap: 12px; padding: 12px; background: var(--bg-elevated); border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); flex-wrap: wrap; }
+.report-severity { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.report-severity.high { background: var(--rose-500); box-shadow: 0 0 8px var(--rose-500); }
+.report-severity.medium { background: var(--amber-400); }
+.report-severity.low { background: var(--emerald-400); }
+.report-row-info { display: flex; align-items: center; gap: 8px; }
+.report-row-type { display: flex; align-items: center; gap: 4px; font-weight: 600; font-size: 0.85rem; }
+.report-row-user { color: var(--text-secondary); font-size: 0.85rem; }
+.report-row-location { display: flex; align-items: center; gap: 4px; font-size: 0.8rem; color: var(--text-muted); margin-left: auto; }
+.report-row-time { display: flex; align-items: center; gap: 4px; font-size: 0.78rem; color: var(--text-muted); }
+.report-status { display: flex; align-items: center; gap: 4px; font-size: 0.78rem; font-weight: 600; text-transform: capitalize; padding: 3px 10px; border-radius: var(--radius-full); }
+.report-status.active { background: rgba(225, 29, 72, 0.1); color: var(--rose-400); }
+.report-status.resolved { background: rgba(16, 185, 129, 0.1); color: var(--emerald-400); }
+.report-status.reviewing { background: rgba(245, 158, 11, 0.1); color: var(--amber-400); }
+
+/* System Alerts */
+.system-alerts-list { display: flex; flex-direction: column; gap: 10px; }
+.system-alert { display: flex; align-items: flex-start; gap: 12px; padding: 14px; background: var(--bg-elevated); border-radius: var(--radius-sm); border-left: 3px solid; }
+.system-alert.alert-danger { border-left-color: var(--rose-400); }
+.system-alert.alert-warning { border-left-color: var(--amber-400); }
+.system-alert.alert-safe { border-left-color: var(--emerald-400); }
+.system-alert-content span:first-child { display: block; font-size: 0.88rem; margin-bottom: 4px; }
+.system-alert-time { font-size: 0.75rem; color: var(--text-muted); }
+
+/* Analytics */
+.analytics-bars { display: flex; gap: 12px; justify-content: space-between; margin-bottom: 16px; padding: 20px 0; }
+.analytics-bar-group { display: flex; flex-direction: column; align-items: center; gap: 8px; flex: 1; }
+.analytics-bar-track { width: 100%; height: 120px; background: var(--bg-elevated); border-radius: 4px; position: relative; overflow: hidden; display: flex; align-items: flex-end; }
+.analytics-bar-fill { width: 100%; background: var(--gradient-primary); border-radius: 4px 4px 0 0; min-height: 4px; }
+.analytics-bar-label { font-size: 0.75rem; color: var(--text-muted); }
+.analytics-legend { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--text-secondary); }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .admin-stats { grid-template-columns: repeat(2, 1fr); }
+  .admin-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .admin-stats { grid-template-columns: 1fr; }
+  .admin-header h1 { font-size: 1.5rem; }
+  .report-row-location { display: none; }
+}
